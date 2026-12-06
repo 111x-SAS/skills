@@ -20,10 +20,10 @@ npx skills add 111x-SAS/skills -g
 
 ```bash
 # Project scope
-npx skills add 111x-SAS/skills --skill <skill-name>
+npx skills add 111x-SAS/skills --skill red-diff
 
 # Global scope
-npx skills add 111x-SAS/skills --skill <skill-name> -g
+npx skills add 111x-SAS/skills --skill red-diff -g
 ```
 
 ### Target a specific agent
@@ -55,7 +55,7 @@ npx skills update    # Update installed skills to latest
 
 | Skill | Description | Individual install |
 | --- | --- | --- |
-| - | - | - |
+| [`red-diff`](skills/red-diff/SKILL.md) | Adversarial multi-model diff and design review. Independent reviewers attack the change, proofs are re-run, and one consolidated verdict (`Must Fix`, `Evaluate`, `Heads Up`, `Rejected`) is returned without modifying code. | `npx skills add 111x-SAS/skills --skill red-diff` |
 
 ---
 
