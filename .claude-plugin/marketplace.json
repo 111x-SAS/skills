@@ -41,6 +41,11 @@
       "name": "orca-deck",
       "source": "./skills/orca-deck",
       "description": "Builds a private local web control panel that wakes Orca bots through webhook automations with strict secret isolation and CLI verification."
+    },
+    {
+      "name": "simplify-first",
+      "source": "./skills/simplify-first",
+      "description": "Removes dead weight, redundant layers, and unnecessary state before building or refactoring, favoring one source of truth and minimal changes."
     }
   ]
 }
