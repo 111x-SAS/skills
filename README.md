@@ -60,6 +60,7 @@ npx skills update    # Update installed skills to latest
 | [`red-diff`](skills/red-diff/SKILL.md) | Adversarial multi-model diff and design review. Independent reviewers attack the change, proofs are re-run, and one consolidated verdict (`Must Fix`, `Evaluate`, `Heads Up`, `Rejected`) is returned without modifying code. | `npx skills add 111x-SAS/skills --skill red-diff` |
 | [`human-copy`](skills/human-copy/SKILL.md) | Strips AI writing habits (em-dashes, buzzwords, filler, chatbot phrasing) from docs, READMEs, PRs, emails, and copy in English and Spanish while preserving meaning, tone, and code blocks. | `npx skills add 111x-SAS/skills --skill human-copy` |
 | [`tech-docs`](skills/tech-docs/SKILL.md) | Writes and reviews single-purpose technical documentation (tutorial, how-to, reference, explanation), READMEs, RFCs, PR briefings, and commit messages for fast scanning and zero guesswork. | `npx skills add 111x-SAS/skills --skill tech-docs` |
+| [`speak-human`](skills/speak-human/SKILL.md) | Restates the last reply or pasted technical text in short, plain everyday language without jargon, while keeping facts and risks intact (with optional audience or length limits). | `npx skills add 111x-SAS/skills --skill speak-human` |
 
 ---
 
