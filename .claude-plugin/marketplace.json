@@ -16,6 +16,11 @@
       "name": "code-speaks",
       "source": "./skills/code-speaks",
       "description": "Deletes needless comments and unsafe suppressions, fixes confusing code at the root cause, and encodes claimed constraints as types, tests, or lint rules."
+    },
+    {
+      "name": "trim-diff",
+      "source": "./skills/trim-diff",
+      "description": "Trims bloated or over-defensive code from a diff before committing without changing behavior, reruns checks, and optionally hands off to code-speaks."
     }
   ]
 }
