@@ -26,6 +26,11 @@
       "name": "human-copy",
       "source": "./skills/human-copy",
       "description": "Strips AI writing habits from docs, READMEs, PR descriptions, emails, and copy in English and Spanish without modifying code blocks."
+    },
+    {
+      "name": "tech-docs",
+      "source": "./skills/tech-docs",
+      "description": "Writes and reviews clear, single-purpose technical documentation, READMEs, RFCs, PR briefings, and commit messages."
     }
   ]
 }
