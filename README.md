@@ -1,0 +1,74 @@
+# 111x Skills
+
+A collection of reusable AI agent skills following the open **`SKILL.md`** standard. Built primarily for **Claude Code** and compatible with **Codex**, **Antigravity**, and **Grok CLI**.
+
+## Installation
+
+Requires Node.js (`npx`). Install all skills at once or pick individual skills using the [skills.sh](https://www.skills.sh/docs) CLI.
+
+### Install all skills
+
+```bash
+# Project scope (current repo)
+npx skills add 111x-SAS/skills
+
+# Global scope (available across all projects)
+npx skills add 111x-SAS/skills -g
+```
+
+### Install an individual skill
+
+```bash
+# Project scope
+npx skills add 111x-SAS/skills --skill <skill-name>
+
+# Global scope
+npx skills add 111x-SAS/skills --skill <skill-name> -g
+```
+
+### Target a specific agent
+
+```bash
+# Claude Code
+npx skills add 111x-SAS/skills -a claude-code
+
+# Codex
+npx skills add 111x-SAS/skills -a codex
+
+# Antigravity
+npx skills add 111x-SAS/skills -a antigravity
+```
+
+> **Note for Grok CLI:** Grok discovers skills in `~/.grok/skills/` (or `.grok/skills/`) and can also load `~/.agents/skills/` via the `[skills]` section in `~/.grok/config.toml`.
+
+### Manage installed skills
+
+```bash
+npx skills list      # List installed skills
+npx skills check     # Check for updates
+npx skills update    # Update installed skills to latest
+```
+
+---
+
+## Available Skills
+
+| Skill | Description | Individual install |
+| --- | --- | --- |
+| - | - | - |
+
+---
+
+## Adding a New Skill
+
+1. Create a folder under `skills/` using lowercase kebab-case: `skills/<skill-name>/`.
+2. Copy `templates/SKILL.md` to `skills/<skill-name>/SKILL.md` and fill in `name`, `description`, and instructions.
+3. Put optional supporting files in `references/`, `scripts/`, or `assets/` inside that skill's folder.
+4. Write all Markdown in plain ASCII (no em-dashes, smart quotes, or Unicode arrows) to keep files clean across terminals and agents.
+5. Add the new skill to the **Available Skills** table in this `README.md` (and `.claude-plugin/marketplace.json` if applicable).
+
+> **Important:** This repository is public. Never commit secrets, tokens, internal URLs, or private client details.
+
+## License
+
+[MIT](LICENSE)

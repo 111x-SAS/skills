@@ -1,0 +1,10 @@
+{
+  "name": "111x-skills",
+  "owner": {
+    "name": "111x S.A.S."
+  },
+  "metadata": {
+    "description": "Reusable AI agent skills by 111x for Claude Code, Codex, Antigravity, and Grok."
+  },
+  "plugins": []
+}
