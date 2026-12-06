@@ -21,6 +21,11 @@
       "name": "trim-diff",
       "source": "./skills/trim-diff",
       "description": "Trims bloated or over-defensive code from a diff before committing without changing behavior, reruns checks, and optionally hands off to code-speaks."
+    },
+    {
+      "name": "human-copy",
+      "source": "./skills/human-copy",
+      "description": "Strips AI writing habits from docs, READMEs, PR descriptions, emails, and copy in English and Spanish without modifying code blocks."
     }
   ]
 }
