@@ -36,6 +36,11 @@
       "name": "speak-human",
       "source": "./skills/speak-human",
       "description": "Restates the last reply or pasted technical text in short, plain everyday language without jargon."
+    },
+    {
+      "name": "orca-deck",
+      "source": "./skills/orca-deck",
+      "description": "Builds a private local web control panel that wakes Orca bots through webhook automations with strict secret isolation and CLI verification."
     }
   ]
 }
