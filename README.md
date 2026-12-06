@@ -56,6 +56,7 @@ npx skills update    # Update installed skills to latest
 | Skill | Description | Individual install |
 | --- | --- | --- |
 | [`red-diff`](skills/red-diff/SKILL.md) | Adversarial multi-model diff and design review. Independent reviewers attack the change, proofs are re-run, and one consolidated verdict (`Must Fix`, `Evaluate`, `Heads Up`, `Rejected`) is returned without modifying code. | `npx skills add 111x-SAS/skills --skill red-diff` |
+| [`code-speaks`](skills/code-speaks/SKILL.md) | Deletes needless comments, commented-out code, and unsafe lint/type suppressions while keeping 5 strict exceptions, applies minimal root-cause fixes to unclear code, and proposes tests, types, or lint rules to replace "do not remove" comments. | `npx skills add 111x-SAS/skills --skill code-speaks` |
 
 ---
 

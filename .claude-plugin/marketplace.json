@@ -11,6 +11,11 @@
       "name": "red-diff",
       "source": "./skills/red-diff",
       "description": "Adversarial multi-model diff and design review with proof verification and a consolidated verdict."
+    },
+    {
+      "name": "code-speaks",
+      "source": "./skills/code-speaks",
+      "description": "Deletes needless comments and unsafe suppressions, fixes confusing code at the root cause, and encodes claimed constraints as types, tests, or lint rules."
     }
   ]
 }
