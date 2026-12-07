@@ -46,6 +46,11 @@
       "name": "simplify-first",
       "source": "./skills/simplify-first",
       "description": "Removes dead weight, redundant layers, and unnecessary state before building or refactoring, favoring one source of truth and minimal changes."
+    },
+    {
+      "name": "what-now",
+      "source": "./skills/what-now",
+      "description": "Read-only chat catch-up that verifies live PR, CI, and worker status and surfaces only the decisions requiring the user."
     }
   ]
 }

@@ -62,6 +62,7 @@ npx skills update    # Update installed skills to latest
 | [`human-copy`](skills/human-copy/SKILL.md) | Strips AI writing habits (em-dashes, buzzwords, filler, chatbot phrasing) from docs, READMEs, PRs, emails, and copy in English and Spanish while preserving meaning, tone, and code blocks. | `npx skills add 111x-SAS/skills --skill human-copy` |
 | [`tech-docs`](skills/tech-docs/SKILL.md) | Writes and reviews single-purpose technical documentation (tutorial, how-to, reference, explanation), READMEs, RFCs, PR briefings, and commit messages for fast scanning and zero guesswork. | `npx skills add 111x-SAS/skills --skill tech-docs` |
 | [`speak-human`](skills/speak-human/SKILL.md) | Restates the last reply or pasted technical text in short, plain everyday language without jargon, while keeping facts and risks intact (with optional audience or length limits). | `npx skills add 111x-SAS/skills --skill speak-human` |
+| [`what-now`](skills/what-now/SKILL.md) | Read-only catch-up since your last real chat message: checks live PR/CI/worker state, summarizes what changed in plain language (using `speak-human` style if installed), and lists only the decisions that need you. | `npx skills add 111x-SAS/skills --skill what-now` |
 | [`orca-deck`](skills/orca-deck/SKILL.md) | Builds a private local web button deck (with optional Tailscale access) that wakes one or more Orca bots via Orca webhook automations, keeping webhook URLs out of chat and browser code and verifying delivery with the Orca CLI. | `npx skills add 111x-SAS/skills --skill orca-deck` |
 
 ---
