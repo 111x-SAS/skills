@@ -70,7 +70,7 @@ npx skills update    # Update installed skills to latest
 ## Adding a New Skill
 
 1. Create a folder under `skills/` using lowercase kebab-case: `skills/<skill-name>/`.
-2. Copy `templates/SKILL.md` to `skills/<skill-name>/SKILL.md` and fill in `name`, `description`, and instructions.
+2. Copy `templates/SKILL.template.md` to `skills/<skill-name>/SKILL.md` and fill in `name`, `description`, and instructions.
 3. Put optional supporting files in `references/`, `scripts/`, or `assets/` inside that skill's folder.
 4. Write all Markdown in plain ASCII (no em-dashes, smart quotes, or Unicode arrows) to keep files clean across terminals and agents.
 5. Add the new skill to the **Available Skills** table in this `README.md` (and `.claude-plugin/marketplace.json` if applicable).
