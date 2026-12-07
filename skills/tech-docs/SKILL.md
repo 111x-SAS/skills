@@ -62,7 +62,7 @@ One document serves one purpose. Do not mix modes in the same page. If a page tr
 - **Snippets and paths:** Match the target repository's existing code style and indentation. Verify that every file path, flag, command, and tree count is accurate at the current commit, and note the command that regenerates derived outputs when relevant.
 - **UI copy is separate:** Product interface strings follow product UX/copy guidelines, not technical documentation rules.
 
-## 6. Optional Handoff to `human-copy`
+## 6. Optional Handoff to `write-like-a-human`
 
-- **Default:** Do **not** run `human-copy` automatically. `tech-docs` runs standalone by default.
-- **Opt-in only:** If the user explicitly asks to also run `human-copy` (for example, `"with human-copy"` or `"also run human-copy"`), run `human-copy` on the updated text after finishing Sections 1 to 5. If `human-copy` is not installed, mention that briefly instead of failing.
+- **Default:** Do **not** run `write-like-a-human` automatically. `tech-docs` runs standalone by default.
+- **Opt-in only:** If the user explicitly asks to also run `write-like-a-human` (for example, `"with write-like-a-human"` or `"also run write-like-a-human"`), run `write-like-a-human` on the updated text after finishing Sections 1 to 5. If `write-like-a-human` is not installed, mention that briefly instead of failing.

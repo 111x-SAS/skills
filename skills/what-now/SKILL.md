@@ -1,6 +1,6 @@
 ---
 name: what-now
-description: "Catch the user up on everything that changed since their last real message in a long or multi-agent chat, verify live PR/CI/worker status without modifying anything, and surface only the decisions that require the user. Uses plain human language (reusing speak-human style if installed) and compact visuals only when they clarify relationships or numbers. Use when asked \"what-now\", \"what now?\", \"catch me up\", \"what needs me?\", or \"what happened while I was away?\"."
+description: "Catch the user up on everything that changed since their last real message in a long or multi-agent chat, verify live PR/CI/worker status without modifying anything, and surface only the decisions that require the user. Uses plain human language (reusing say-it-simply style if installed) and compact visuals only when they clarify relationships or numbers. Use when asked \"what-now\", \"what now?\", \"catch me up\", \"what needs me?\", or \"what happened while I was away?\"."
 ---
 
 # What Now
@@ -34,7 +34,7 @@ Rules for filtering:
 ## 3. Match Voice and Language
 
 - Reply in the language the user is using in this conversation.
-- **Voice (`speak-human` integration):** If the `speak-human` skill is installed, apply its plain-language voice (no jargon, short sentences, preserve real risks and facts) to this reply while keeping `what-now`'s catch-up task. If `speak-human` is not installed, follow the same plain-language standard directly:
+- **Voice (`say-it-simply` integration):** If the `say-it-simply` skill is installed, apply its plain-language voice (no jargon, short sentences, preserve real risks and facts) to this reply while keeping `what-now`'s catch-up task. If `say-it-simply` is not installed, follow the same plain-language standard directly:
   - Say what changed for users, not internal implementation steps ("the tests pass", not "CI is green").
   - Omit commit hashes, raw file paths, build numbers, and shell commands unless the user needs one to act.
   - Refer to each PR, branch, or task by a plain name the user recognizes.

@@ -1,9 +1,9 @@
 ---
-name: speak-human
-description: "Restate the last reply or a pasted technical block in short, plain everyday language with zero unnecessary jargon. Supports optional audience or length constraints (for example, for a client, for a PM, or in 2 sentences). Use when asked to \"speak-human\", \"say that in plain words\", \"drop the jargon\", \"explain this simply\", or \"translate this for a client\"."
+name: say-it-simply
+description: "Restate the last reply or a pasted technical block in short, plain everyday language with zero unnecessary jargon. Supports optional audience or length constraints (for example, for a client, for a PM, or in 2 sentences). Use when asked to \"say-it-simply\", \"say it simply\", \"say that in plain words\", \"drop the jargon\", \"explain this simply\", or \"translate this for a client\"."
 ---
 
-# Speak Human
+# Say It Simply
 
 Say it again in plain, everyday words.
 

@@ -1,9 +1,9 @@
 ---
-name: human-copy
-description: "Strip AI writing habits from documentation, READMEs, PR descriptions, commit messages, emails, and product copy while keeping the original meaning and tone. Removes em-dashes, AI buzzwords, filler phrasing, chatbot openers/closers, and vague fluff in English and Spanish without touching code blocks or links. Use when asked to \"human-copy\", \"humanize this text\", \"remove AI tone\", \"strip em-dashes\", or polish prose before publishing."
+name: write-like-a-human
+description: "Strip AI writing habits from documentation, READMEs, PR descriptions, commit messages, emails, and product copy while keeping the original meaning and tone. Removes em-dashes, AI buzzwords, filler phrasing, chatbot openers/closers, and vague fluff in English and Spanish without touching code blocks or links. Use when asked to \"write-like-a-human\", \"write like a human\", \"humanize this text\", \"remove AI tone\", \"strip em-dashes\", or polish prose before publishing."
 ---
 
-# Human Copy
+# Write Like a Human
 
 Rewrite prose to remove AI writing tells while preserving the exact meaning, technical accuracy, and intended tone.
 

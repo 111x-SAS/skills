@@ -1,4 +1,4 @@
-# Human Copy Pattern Reference
+# Write Like a Human Pattern Reference
 
 Check prose against these five pattern groups and rewrite each hit into direct, concrete language.
 
